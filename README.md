@@ -1,8 +1,8 @@
 # Save the Burnt Rice: A Three-Step Kitchen Rescue
 
-![make.fun](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea.svg)
-![rank](https://make.fun/badge/janiyabautista613/burnt-rice-rescue-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/burnt-rice-rescue-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
+[![rank](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/janiyabautista613/burnt-rice-rescue-dec17/rank.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/leaderboard)
+[![reward](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/janiyabautista613/burnt-rice-rescue-dec17/reward.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 
 Entry for the make.fun bounty "Save the Burnt Rice: A Three-Step Kitchen
 Rescue": exactly three short steps, in English and within the 280-character
